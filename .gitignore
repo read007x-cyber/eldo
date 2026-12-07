@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & Temporary files
+*.log
+tmp/
